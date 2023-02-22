@@ -6,19 +6,19 @@
 
 ## Choose export textures & shaders in the export menu
 
-![](https://i.ibb.co/bKPyKxK/2.png)
-
 note: If you have many blender objects in your scene, select the ones with textures & shaders you want to export.
-
 In the export window (as shown below), check "selected only"
+
+![](https://i.ibb.co/bKPyKxK/2.png)
 
 ***
 
 ## Adjust the shader settings as you would like. Export!
 
-![](https://i.ibb.co/48KNrmC/3.png)
-
+For alpha shaders, use the alpha blend mode.
 You can also decide if you only want to export textures or shaders. The default is both.
+
+![](https://i.ibb.co/48KNrmC/3.png)
 
 ***
 
